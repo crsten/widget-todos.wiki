@@ -1,4 +1,4 @@
-#Widgets that i want to build
+##A list of widgets i want to build
 
 * Dropdown (inspiration: [http://semantic-ui.com/modules/dropdown.html](Semantic UI - Dropdown))
 * Timepicker
